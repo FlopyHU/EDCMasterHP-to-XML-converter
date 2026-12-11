@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="assets/logo.png" alt="EDCMasterHP to TunerPro XDF Converter Logo" width="128" />
+</p>
+
 ![Tech](https://img.shields.io/badge/Tech-HTML5%20%7C%20JavaScript-yellow.svg)
 ![Target](https://img.shields.io/badge/Target-TunerPro%20XDF-blue.svg)
 ![License](https://img.shields.io/badge/license-Open_Source-green.svg)
