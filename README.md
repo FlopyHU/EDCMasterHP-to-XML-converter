@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/logo.png" alt="EDCMasterHP to TunerPro XDF Converter Logo" width="128" />
+  <img src="EDCmasterLogo.jpeg" alt="EDCMasterHP to TunerPro XDF Converter Logo" width="128" />
 </p>
 
 ![Tech](https://img.shields.io/badge/Tech-HTML5%20%7C%20JavaScript-yellow.svg)
